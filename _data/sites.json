@@ -251,6 +251,12 @@
     "difficulty": "easy",
     "gathered_data": ["info1", "info4", "info8", "info10", "info13"]
 },
+{
+    "name": "GCS Cheats",                                                                                                
+    "url": "https://gcscheats.com/terms/",
+    "difficulty": "easy",
+    "gathered_data": ["info1", "info4", "info5"]
+},
     {
     "name": "Badoo",
     "url": "https://badoo.com/privacy/",
